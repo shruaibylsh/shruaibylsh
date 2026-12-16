@@ -1,16 +1,17 @@
-## Hi there 👋
+**Hi, I'm Sihui Lin! (｡･ω･｡)**
 
-<!--
-**shruaibylsh/shruaibylsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a master's student in Computational Design at Carnegie Mellon University, with a BS in Statistics and BA in Architecture from UCLA. I'm interested in exploring the applications of AI/ML across design technology and human-computer interaction.
 
-Here are some ideas to get you started:
+**✦ Currently Exploring**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LLM-based human behavior simulation and evaluation
+- Agentic AI and multi-agent systems
+- 3D machine learning and spatial intelligence
+
+**✦ Find Me Here**
+
+🌐 Website: [sihuilin.com](https://sihuilin.com/)
+
+💫 LinkedIn: [linkedin.com/in/sihuilin](https://linkedin.com/in/sihuilin/)
+
+✉️ Email: [sihuilin@andrew.cmu.edu](mailto:sihuilin@andrew.cmu.edu)
